@@ -1,0 +1,20 @@
+# Compiled output
+out/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.eml
+.project
+.classpath
+.settings/
+
+# macOS
+.DS_Store
+
+# Data (optional: remove the next line if you want to track student data)
+data/students.csv
