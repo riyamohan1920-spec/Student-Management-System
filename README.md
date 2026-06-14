@@ -1,6 +1,6 @@
 # 📚 Student Management System
 
-A **Java console application** for managing student records, built with clean OOP principles — a great portfolio project for GitHub.
+A **Java console application** for managing student records, built with clean OOP principles.
 
 ---
 
